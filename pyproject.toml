@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lipsync"
+version = "2.0.0"
+description = "Lip sync pipeline for dubbed videos — audio alignment + face re-animation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+dependencies = [
+    "openai-whisper>=20231117",
+    "librosa>=0.10.0",
+    "soundfile>=0.12.0",
+    "numpy>=1.23.0",
+    "click>=8.0",
+    "pydub>=0.25.0",
+]
+
+[project.optional-dependencies]
+scene = ["scenedetect[opencv]>=0.6"]
+face = ["mediapipe>=0.10"]
+all = ["lipsync[scene,face]"]
+
+[project.scripts]
+lipsync = "lipsync.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

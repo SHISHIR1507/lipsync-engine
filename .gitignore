@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio/Video outputs (generated)
+*.wav
+*.mp4
+*.mp3
+*.avi
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Test outputs
+aligned_*
+output_*
